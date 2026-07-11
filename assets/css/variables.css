@@ -1,0 +1,179 @@
+/* ==========================================================================
+   Kawade Kar Solutions — Design Tokens
+   Premium enterprise design system (single source of truth)
+   ========================================================================== */
+
+:root {
+  /* --- Brand Palette --------------------------------------------------- */
+  --navy-900: #050f28;
+  --navy-800: #081634;
+  --navy-700: #0a1f44;
+  --navy-600: #0d2a5c;
+  --navy-500: #123a7a;
+
+  --blue-700: #12448f;
+  --blue-600: #1a56db;
+  --blue-500: #2f6bed;
+  --blue-400: #5b8def;
+  --blue-100: #e6efff;
+  --blue-50:  #f2f7ff;
+
+  --gold-600: #b7902f;
+  --gold-500: #c8a951;
+  --gold-400: #dcc077;
+  --gold-100: #f6eecf;
+
+  /* --- Neutrals --------------------------------------------------------- */
+  --white:    #ffffff;
+  --grey-50:  #f7f9fc;
+  --grey-100: #eef2f8;
+  --grey-200: #e2e8f2;
+  --grey-300: #cbd5e3;
+  --grey-400: #94a3b8;
+  --grey-500: #64748b;
+  --grey-600: #475569;
+  --grey-700: #334155;
+  --grey-800: #1e293b;
+  --grey-900: #0f172a;
+
+  /* --- Semantic (Light theme default) ---------------------------------- */
+  --bg:            #ffffff;
+  --bg-subtle:     #f7f9fc;
+  --bg-elevated:   #ffffff;
+  --bg-inverse:    #0a1f44;
+  --surface:       #ffffff;
+  --surface-glass: rgba(255, 255, 255, 0.72);
+
+  --text:          #0f172a;
+  --text-soft:     #475569;
+  --text-muted:    #64748b;
+  --text-inverse:  #eef2f8;
+
+  --heading:       #0a1f44;
+  --border:        #e2e8f2;
+  --border-strong: #cbd5e3;
+
+  --brand:         #1a56db;
+  --brand-strong:  #12448f;
+  --brand-navy:    #0a1f44;
+  --accent:        #c8a951;
+  --accent-strong: #b7902f;
+
+  --ring: rgba(26, 86, 219, 0.45);
+
+  /* --- Gradients -------------------------------------------------------- */
+  --grad-brand:   linear-gradient(135deg, #123a7a 0%, #1a56db 55%, #2f6bed 100%);
+  --grad-navy:    linear-gradient(135deg, #050f28 0%, #0a1f44 60%, #123a7a 100%);
+  --grad-gold:    linear-gradient(135deg, #dcc077 0%, #c8a951 50%, #b7902f 100%);
+  --grad-sheen:   linear-gradient(120deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.35) 50%, rgba(255,255,255,0) 100%);
+  --grad-hero-glow: radial-gradient(60% 60% at 80% 10%, rgba(47,107,237,0.30) 0%, rgba(10,31,68,0) 70%);
+
+  /* --- Typography ------------------------------------------------------- */
+  --font-display: "Plus Jakarta Sans", "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Manrope", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body:    "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --fs-hero:    clamp(2.4rem, 1.2rem + 4.6vw, 4.4rem);
+  --fs-h1:      clamp(2rem, 1.2rem + 3vw, 3.25rem);
+  --fs-h2:      clamp(1.65rem, 1.1rem + 2vw, 2.5rem);
+  --fs-h3:      clamp(1.3rem, 1rem + 1.1vw, 1.7rem);
+  --fs-h4:      clamp(1.1rem, 1rem + 0.5vw, 1.3rem);
+  --fs-lead:    clamp(1.05rem, 1rem + 0.4vw, 1.28rem);
+  --fs-base:    1rem;
+  --fs-sm:      0.9rem;
+  --fs-xs:      0.8rem;
+
+  --lh-tight:   1.12;
+  --lh-snug:    1.3;
+  --lh-normal:  1.65;
+
+  --ls-tight:   -0.02em;
+  --ls-wide:    0.14em;
+
+  /* --- Spacing scale ---------------------------------------------------- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.5rem;
+  --space-6:  2rem;
+  --space-7:  3rem;
+  --space-8:  4rem;
+  --space-9:  6rem;
+  --space-10: 8rem;
+
+  --section-y: clamp(4rem, 3rem + 5vw, 7.5rem);
+  --container: 1240px;
+  --container-narrow: 900px;
+
+  /* --- Radii ------------------------------------------------------------ */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --r-pill: 999px;
+
+  /* --- Shadows ---------------------------------------------------------- */
+  --shadow-xs: 0 1px 2px rgba(10, 31, 68, 0.06);
+  --shadow-sm: 0 2px 8px rgba(10, 31, 68, 0.06), 0 1px 2px rgba(10, 31, 68, 0.05);
+  --shadow-md: 0 10px 30px -12px rgba(10, 31, 68, 0.18), 0 4px 10px -6px rgba(10, 31, 68, 0.10);
+  --shadow-lg: 0 24px 60px -20px rgba(10, 31, 68, 0.28), 0 8px 20px -12px rgba(10, 31, 68, 0.14);
+  --shadow-glow: 0 20px 50px -18px rgba(26, 86, 219, 0.45);
+  --shadow-gold: 0 14px 34px -14px rgba(183, 144, 47, 0.55);
+
+  /* --- Motion ----------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur: 280ms;
+  --dur-slow: 520ms;
+
+  /* --- Layout ----------------------------------------------------------- */
+  --header-h: 76px;
+  --z-header: 1000;
+  --z-float: 1100;
+  --z-overlay: 1200;
+  --z-modal: 1300;
+}
+
+/* --- Dark theme ------------------------------------------------------- */
+[data-theme="dark"] {
+  --bg:            #060d1f;
+  --bg-subtle:     #0a1428;
+  --bg-elevated:   #0e1c38;
+  --bg-inverse:    #030814;
+  --surface:       #0e1c38;
+  --surface-glass: rgba(14, 28, 56, 0.66);
+
+  --text:          #e7edf7;
+  --text-soft:     #b3c1d9;
+  --text-muted:    #8697b5;
+  --text-inverse:  #0a1f44;
+
+  --heading:       #f3f7ff;
+  --border:        #1c2c4d;
+  --border-strong: #2a3d63;
+
+  --brand:         #5b8def;
+  --brand-strong:  #2f6bed;
+  --brand-navy:    #04102b;
+  --accent:        #dcc077;
+  --accent-strong: #c8a951;
+
+  --ring: rgba(91, 141, 239, 0.5);
+
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 12px 34px -14px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 26px 64px -22px rgba(0, 0, 0, 0.7);
+
+  --grad-hero-glow: radial-gradient(60% 60% at 80% 10%, rgba(91,141,239,0.22) 0%, rgba(3,8,20,0) 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Kawade Kar Solutions Pvt Ltd",
+  "short_name": "Kawade Kar",
+  "description": "Government tax and compliance consultants specialising in GST, Income Tax, TDS, Professional Tax, Labour Cess, Royalty and contractor compliance.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a1f44",
+  "theme_color": "#0a1f44",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "assets/favicon/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

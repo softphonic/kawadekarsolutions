@@ -1,0 +1,148 @@
+/* ==========================================================================
+   Kawade Kar Solutions — Responsive Layers
+   Breakpoints: 1280, 1024, 900, 768, 600, 480, 375, 320
+   ========================================================================== */
+
+/* ---------- <= 1080px : shrink process/stats ------------------------- */
+@media (max-width: 1080px) {
+  .footer-top { grid-template-columns: 1.4fr 1fr 1.4fr; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+
+/* ---------- <= 1024px : tablet landscape ----------------------------- */
+@media (max-width: 1024px) {
+  :root { --header-h: 68px; }
+
+  .feature-grid,
+  .testi-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .process__track { grid-template-columns: repeat(3, 1fr); row-gap: var(--space-7); }
+  .process__track::before { display: none; }
+
+  .hero__grid { grid-template-columns: 1fr; gap: var(--space-8); }
+  .hero__visual { max-width: 520px; }
+
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- <= 900px : nav becomes drawer ---------------------------- */
+@media (max-width: 900px) {
+  .nav-toggle { display: grid; place-items: center; }
+
+  .primary-nav {
+    position: fixed;
+    top: 0; right: 0;
+    height: 100dvh;
+    width: min(84vw, 360px);
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    flex-direction: column;
+    align-items: stretch;
+    padding: calc(var(--header-h) + 1rem) var(--space-5) var(--space-6);
+    transform: translateX(100%);
+    transition: transform var(--dur) var(--ease-out);
+    overflow-y: auto;
+    z-index: var(--z-header);
+  }
+  .primary-nav.is-open { transform: translateX(0); }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    width: 100%;
+  }
+  .nav-link {
+    padding: 0.9rem 1rem;
+    font-size: 1.05rem;
+    border-radius: var(--r-sm);
+  }
+  .nav-link.is-active::after { display: none; }
+  .nav-link.is-active { background: var(--blue-50); }
+
+  .primary-nav .btn { margin-top: var(--space-4); }
+
+  .contact-grid { grid-template-columns: 1fr; }
+  .reviews-summary { grid-template-columns: 1fr; text-align: center; }
+  .reviews-score { border-right: none; padding-right: 0; padding-bottom: var(--space-5); border-bottom: 1px solid var(--border); }
+
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- <= 768px : tablet portrait ------------------------------- */
+@media (max-width: 768px) {
+  .split { grid-template-columns: 1fr; gap: var(--space-7); }
+
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+
+  .trust-strip .container { justify-content: center; text-align: center; }
+}
+
+/* ---------- <= 600px : large phone ----------------------------------- */
+@media (max-width: 600px) {
+  .feature-grid,
+  .testi-grid,
+  .grid-2,
+  .grid-3,
+  .grid-4 { grid-template-columns: 1fr; }
+
+  .process__track { grid-template-columns: 1fr; }
+
+  .hero__cta { flex-direction: column; align-items: stretch; }
+  .hero__cta .btn { width: 100%; }
+
+  .form-grid { grid-template-columns: 1fr; }
+
+  .cta-banner .btn-row { flex-direction: column; align-items: stretch; }
+
+  .footer-bottom { flex-direction: column; align-items: flex-start; text-align: left; }
+
+  .calendar-table { display: block; overflow-x: auto; white-space: nowrap; }
+
+  .hero-float { right: 8px; bottom: -16px; padding: 0.7rem 0.85rem; }
+  .hero-float__val { font-size: 1.15rem; }
+}
+
+/* ---------- <= 480px : phone ----------------------------------------- */
+@media (max-width: 480px) {
+  .footer-top { grid-template-columns: 1fr; }
+
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+
+  .brand__tag { display: none; }
+
+  .contact-info-card { flex-direction: row; }
+
+  .resource-card { flex-wrap: wrap; }
+  .resource-card__body { flex-basis: 60%; }
+
+  .floaties .float-btn { width: 50px; height: 50px; }
+  .back-to-top { bottom: calc(clamp(1rem, 0.5rem + 1vw, 1.75rem) + 120px); }
+}
+
+/* ---------- <= 375px : small phone ----------------------------------- */
+@media (max-width: 375px) {
+  :root { --fs-base: 0.96rem; }
+  .container { padding-inline: 1rem; }
+  .hero-card { padding: 1.15rem; }
+  .stat { padding: var(--space-5) var(--space-3); }
+}
+
+/* ---------- <= 320px : very small ------------------------------------ */
+@media (max-width: 320px) {
+  .brand__name { font-size: 0.98rem; }
+  .btn { padding: 0.75rem 1.1rem; font-size: 0.9rem; }
+  .stats-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Landscape phones ----------------------------------------- */
+@media (max-height: 480px) and (orientation: landscape) {
+  .primary-nav { padding-top: 5rem; }
+  .hero { padding-top: calc(var(--header-h) + 2rem); }
+}
+
+/* ---------- Large desktop -------------------------------------------- */
+@media (min-width: 1600px) {
+  :root { --container: 1340px; }
+}
