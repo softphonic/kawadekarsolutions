@@ -1023,7 +1023,8 @@ strong { color: var(--heading); font-weight: 700; }
 .back-to-top {
   position: fixed;
   right: clamp(1rem, 0.5rem + 1vw, 1.75rem);
-  bottom: calc(clamp(1rem, 0.5rem + 1vw, 1.75rem) + 132px);
+  /* Clear 3 float buttons (54px) + 2 gaps (0.75rem) + spacing above the stack */
+  bottom: calc(clamp(1rem, 0.5rem + 1vw, 1.75rem) + (54px * 3) + (0.75rem * 2) + 14px);
   width: 46px; height: 46px;
   border-radius: 50%;
   display: grid; place-items: center;

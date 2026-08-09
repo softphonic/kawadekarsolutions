@@ -80,32 +80,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  /* --- FAQ accordion -------------------------------------------------- */
-  KKS.qsa(".faq-item").forEach((item) => {
-    const btn = KKS.qs(".faq-q", item);
-    const ans = KKS.qs(".faq-a", item);
-    if (!btn || !ans) return;
-    btn.addEventListener("click", () => {
-      const isOpen = item.classList.contains("is-open");
-      // close siblings within the same list
-      const list = item.closest(".faq-list");
-      if (list) {
-        KKS.qsa(".faq-item.is-open", list).forEach((other) => {
-          if (other !== item) {
-            other.classList.remove("is-open");
-            const oBtn = KKS.qs(".faq-q", other);
-            const oAns = KKS.qs(".faq-a", other);
-            if (oBtn) oBtn.setAttribute("aria-expanded", "false");
-            if (oAns) oAns.style.maxHeight = null;
-          }
-        });
-      }
-      item.classList.toggle("is-open", !isOpen);
-      btn.setAttribute("aria-expanded", String(!isOpen));
-      ans.style.maxHeight = !isOpen ? ans.scrollHeight + "px" : null;
-    });
-  });
-
   /* --- Quick contact popup ------------------------------------------- */
   const popup = KKS.qs(".quick-popup");
   const openers = KKS.qsa("[data-open-popup]");

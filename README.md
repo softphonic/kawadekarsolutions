@@ -14,7 +14,7 @@ Built with **HTML5, CSS3 and vanilla JavaScript (ES6)** only — no frameworks, 
 - Sticky glass header, mega footer, floating WhatsApp/Call/Quick-Enquiry buttons, back-to-top
 - Scroll progress bar, preloader, animated counters, scroll-reveal animations, animated skill bars
 - Accessible: semantic HTML, ARIA, keyboard navigation, visible focus states, skip link, reduced-motion support
-- SEO ready: meta tags, Open Graph, Twitter cards, canonical URLs, `robots.txt`, `sitemap.xml`, JSON-LD (LocalBusiness, WebSite, Breadcrumb, FAQPage)
+- SEO ready: meta tags, Open Graph, Twitter cards, canonical URLs, `robots.txt`, `sitemap.xml`, JSON-LD (LocalBusiness, WebSite, Breadcrumb)
 - Print-friendly pages and downloadable, print-ready checklist documents
 - Service search, quick-contact popup, static newsletter UI
 
@@ -26,9 +26,7 @@ Built with **HTML5, CSS3 and vanilla JavaScript (ES6)** only — no frameworks, 
 ├─ about.html            About Us
 ├─ services.html         Services + compliance calendar + search
 ├─ industries.html       Industries We Serve
-├─ resources.html        Download Resources
-├─ tax-updates.html      Latest Tax Updates
-├─ faq.html              FAQ (with FAQPage schema)
+├─ resources.html        Download Resources (incl. Labour Cess Challan)
 ├─ contact.html          Contact + form + Google Maps
 ├─ privacy-policy.html   Privacy Policy
 ├─ 404.html              Custom 404 page
@@ -39,7 +37,7 @@ Built with **HTML5, CSS3 and vanilla JavaScript (ES6)** only — no frameworks, 
 ├─ .nojekyll             Serve files as-is on GitHub Pages
 └─ assets/
    ├─ css/  (variables, style, components, animations, responsive)
-   ├─ js/   (utils, main, animations, footer)
+   ├─ js/   (site-data, utils, main, animations, footer)
    ├─ images/  (og-image.svg)
    ├─ icons/   (reserved)
    ├─ fonts/   (reserved — fonts loaded via Google Fonts)
