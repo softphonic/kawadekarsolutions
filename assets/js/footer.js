@@ -28,13 +28,13 @@
         '<div class="footer-col">' +
           '<h4>Company</h4>' +
           '<nav class="footer-links" aria-label="Company links">' +
-            '<a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="industries.html">Industries</a><a href="faq.html">FAQs</a><a href="contact.html">Contact</a>' +
+            '<a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="industries.html">Industries</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a>' +
           '</nav>' +
         '</div>' +
         '<div class="footer-col">' +
           '<h4>Explore</h4>' +
           '<nav class="footer-links" aria-label="Explore links">' +
-            '<a href="services.html">GST Compliance</a><a href="services.html">Income Tax &amp; TDS</a><a href="tax-updates.html">Tax Updates</a><a href="resources.html">Download Resources</a><a href="privacy-policy.html">Privacy Policy</a>' +
+            '<a href="services.html">GST Compliance</a><a href="services.html">Income Tax &amp; TDS</a><a href="index.html#cms-software">CMS Software</a><a href="resources.html">Download Resources</a><a href="privacy-policy.html">Privacy Policy</a>' +
           '</nav>' +
         '</div>' +
         '<div class="footer-col">' +

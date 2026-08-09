@@ -67,6 +67,7 @@
   .reviews-score { border-right: none; padding-right: 0; padding-bottom: var(--space-5); border-bottom: 1px solid var(--border); }
 
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .audience-grid { grid-template-columns: 1fr; }
 }
 
 /* ---------- <= 768px : tablet portrait ------------------------------- */
@@ -116,9 +117,12 @@
 
   .resource-card { flex-wrap: wrap; }
   .resource-card__body { flex-basis: 60%; }
+  .audience-grid { grid-template-columns: 1fr; }
+  .cms-card__actions .btn { flex: 1 1 100%; }
 
   .floaties .float-btn { width: 50px; height: 50px; }
-  .back-to-top { bottom: calc(clamp(1rem, 0.5rem + 1vw, 1.75rem) + 120px); }
+  /* Clear 3 smaller float buttons (50px) + gaps + spacing */
+  .back-to-top { bottom: calc(clamp(1rem, 0.5rem + 1vw, 1.75rem) + (50px * 3) + (0.75rem * 2) + 14px); }
 }
 
 /* ---------- <= 375px : small phone ----------------------------------- */
